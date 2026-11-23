@@ -1,7 +1,7 @@
 {
   "carrier_id": "ups",
-  "effective_date": "2026-11-16",
-  "note": "Estimated rates based on published UPS international tariffs. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]",
+  "effective_date": "2026-11-23",
+  "note": "Estimated rates based on published UPS international tariffs. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]",
   "zones": [
     {
       "zone": 1,
@@ -182,99 +182,99 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          109.35,
-          131.38,
-          152.99,
-          174.64,
-          196.47,
-          218.25,
-          240,
-          261.69,
-          283.56
+          115.8,
+          139.13,
+          162.02,
+          184.94,
+          208.06,
+          231.13,
+          254.16,
+          277.13,
+          300.29
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          145.86,
-          175.01,
-          203.88,
-          232.78,
-          261.94,
-          290.98,
-          319.91,
-          348.92,
-          377.83
+          154.47,
+          185.34,
+          215.91,
+          246.51,
+          277.39,
+          308.15,
+          338.78,
+          369.51,
+          400.12
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          211.49,
-          253.64,
-          295.65,
-          337.62,
-          379.73,
-          421.95,
-          463.87,
-          506.01,
-          547.95
+          223.97,
+          268.6,
+          313.09,
+          357.54,
+          402.13,
+          446.85,
+          491.24,
+          535.86,
+          580.28
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          364.78,
-          437.24,
-          509.88,
-          582.3,
-          654.85,
-          727.4,
-          799.84,
-          872.28,
-          944.94
+          386.3,
+          463.04,
+          539.96,
+          616.66,
+          693.49,
+          770.32,
+          847.03,
+          923.74,
+          1000.69
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          612.6,
-          734.67,
-          856.32,
-          978.17,
-          1100.13,
-          1222.03,
-          1343.77,
-          1465.42,
-          1587.34
+          648.74,
+          778.02,
+          906.84,
+          1035.88,
+          1165.04,
+          1294.13,
+          1423.05,
+          1551.88,
+          1680.99
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          1050.35,
-          1259.54,
-          1467.94,
-          1676.66,
-          1885.8,
-          2094.88,
-          2303.59,
-          2512.13,
-          2721.17
+          1112.32,
+          1333.85,
+          1554.55,
+          1775.58,
+          1997.06,
+          2218.48,
+          2439.5,
+          2660.35,
+          2881.72
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          1458.87,
-          1749.09,
-          2038.99,
-          2328.76,
-          2619.17,
-          2909.64,
-          3199.39,
-          3489.19,
-          3779.59
+          1544.94,
+          1852.29,
+          2159.29,
+          2466.16,
+          2773.7,
+          3081.31,
+          3388.15,
+          3695.05,
+          4002.59
         ]
       }
     ],
@@ -282,99 +282,99 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          109.35,
-          131.38,
-          152.99,
-          174.64,
-          196.47,
-          218.25,
-          240,
-          261.69,
-          283.56
+          115.8,
+          139.13,
+          162.02,
+          184.94,
+          208.06,
+          231.13,
+          254.16,
+          277.13,
+          300.29
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          145.86,
-          175.01,
-          203.88,
-          232.78,
-          261.94,
-          290.98,
-          319.91,
-          348.92,
-          377.83
+          154.47,
+          185.34,
+          215.91,
+          246.51,
+          277.39,
+          308.15,
+          338.78,
+          369.51,
+          400.12
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          211.49,
-          253.64,
-          295.65,
-          337.62,
-          379.73,
-          421.95,
-          463.87,
-          506.01,
-          547.95
+          223.97,
+          268.6,
+          313.09,
+          357.54,
+          402.13,
+          446.85,
+          491.24,
+          535.86,
+          580.28
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          364.78,
-          437.24,
-          509.88,
-          582.3,
-          654.85,
-          727.4,
-          799.84,
-          872.28,
-          944.94
+          386.3,
+          463.04,
+          539.96,
+          616.66,
+          693.49,
+          770.32,
+          847.03,
+          923.74,
+          1000.69
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          612.6,
-          734.67,
-          856.32,
-          978.17,
-          1100.13,
-          1222.03,
-          1343.77,
-          1465.42,
-          1587.34
+          648.74,
+          778.02,
+          906.84,
+          1035.88,
+          1165.04,
+          1294.13,
+          1423.05,
+          1551.88,
+          1680.99
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          1050.35,
-          1259.54,
-          1467.94,
-          1676.66,
-          1885.8,
-          2094.88,
-          2303.59,
-          2512.13,
-          2721.17
+          1112.32,
+          1333.85,
+          1554.55,
+          1775.58,
+          1997.06,
+          2218.48,
+          2439.5,
+          2660.35,
+          2881.72
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          1458.87,
-          1749.09,
-          2038.99,
-          2328.76,
-          2619.17,
-          2909.64,
-          3199.39,
-          3489.19,
-          3779.59
+          1544.94,
+          1852.29,
+          2159.29,
+          2466.16,
+          2773.7,
+          3081.31,
+          3388.15,
+          3695.05,
+          4002.59
         ]
       }
     ]

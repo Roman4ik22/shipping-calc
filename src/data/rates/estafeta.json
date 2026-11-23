@@ -44,104 +44,104 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          6.98,
-          15.98,
-          55.68,
-          69.64
+          7.19,
+          16.46,
+          57.35,
+          71.73
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          9.29,
-          21.19,
-          74.27,
-          92.8
+          9.57,
+          21.83,
+          76.5,
+          95.58
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          13.47,
-          30.8,
-          107.7,
-          134.6
+          13.87,
+          31.72,
+          110.93,
+          138.64
         ]
       },
       {
         "weight_kg": 3,
         "prices_by_zone": [
-          17.17,
-          39.26,
-          137.41,
-          171.73
+          17.69,
+          40.44,
+          141.53,
+          176.88
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          23.19,
-          53.1,
-          185.63,
-          232.01
+          23.89,
+          54.69,
+          191.2,
+          238.97
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          39.01,
-          89.15,
-          311.89,
-          389.89
+          40.18,
+          91.82,
+          321.25,
+          401.59
         ]
       },
       {
         "weight_kg": 15,
         "prices_by_zone": [
-          53.89,
-          123.04,
-          430.7,
-          538.39
+          55.51,
+          126.73,
+          443.62,
+          554.54
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          66.88,
-          152.73,
-          534.71,
-          668.4
+          68.89,
+          157.31,
+          550.75,
+          688.45
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          92.8,
-          212.2,
-          742.69,
-          928.28
+          95.58,
+          218.57,
+          764.97,
+          956.13
         ]
       },
       {
         "weight_kg": 50,
         "prices_by_zone": [
-          394.52,
-          901.81,
-          3156.3,
-          3945.33
+          406.36,
+          928.86,
+          3250.99,
+          4063.69
         ]
       },
       {
         "weight_kg": 68,
         "prices_by_zone": [
-          536.58,
-          1226.42,
-          4292.55,
-          5365.68
+          552.68,
+          1263.21,
+          4421.33,
+          5526.65
         ]
       }
     ]
   },
-  "effective_date": "2026-11-16",
-  "note": "[Updated from Estafeta published tariffs March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]"
+  "effective_date": "2026-11-23",
+  "note": "[Updated from Estafeta published tariffs March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]"
 }

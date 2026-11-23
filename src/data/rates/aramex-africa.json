@@ -1,7 +1,7 @@
 {
   "carrier_id": "aramex-africa",
-  "effective_date": "2026-11-16",
-  "note": "Estimated Aramex Africa regional rates. Intra-Africa shipping with hubs in Kenya, Nigeria, South Africa. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]",
+  "effective_date": "2026-11-23",
+  "note": "Estimated Aramex Africa regional rates. Intra-Africa shipping with hubs in Kenya, Nigeria, South Africa. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]",
   "zones": [
     {
       "zone": 1,
@@ -98,71 +98,71 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          9.97,
-          22.36,
-          34.77,
-          47.25,
-          59.71
+          10.27,
+          23.03,
+          35.81,
+          48.67,
+          61.5
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          13.23,
-          29.89,
-          46.47,
-          63.03,
-          79.53
+          13.63,
+          30.79,
+          47.86,
+          64.92,
+          81.92
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          19.22,
-          43.26,
-          67.31,
-          91.34,
-          115.38
+          19.8,
+          44.56,
+          69.33,
+          94.08,
+          118.84
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          33.21,
-          74.57,
-          115.99,
-          157.48,
-          198.93
+          34.21,
+          76.81,
+          119.47,
+          162.2,
+          204.9
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          55.68,
-          125.32,
-          194.94,
-          264.53,
-          334.18
+          57.35,
+          129.08,
+          200.79,
+          272.47,
+          344.21
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          95.5,
-          214.9,
-          334.18,
-          453.5,
-          572.89
+          98.37,
+          221.35,
+          344.21,
+          467.11,
+          590.08
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          132.64,
-          298.43,
-          464.19,
-          629.95,
-          795.66
+          136.62,
+          307.38,
+          478.12,
+          648.85,
+          819.53
         ]
       }
     ],
@@ -170,71 +170,71 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          9.97,
-          22.36,
-          34.77,
-          47.25,
-          59.71
+          10.27,
+          23.03,
+          35.81,
+          48.67,
+          61.5
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          13.23,
-          29.89,
-          46.47,
-          63.03,
-          79.53
+          13.63,
+          30.79,
+          47.86,
+          64.92,
+          81.92
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          19.22,
-          43.26,
-          67.31,
-          91.34,
-          115.38
+          19.8,
+          44.56,
+          69.33,
+          94.08,
+          118.84
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          33.21,
-          74.57,
-          115.99,
-          157.48,
-          198.93
+          34.21,
+          76.81,
+          119.47,
+          162.2,
+          204.9
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          55.68,
-          125.32,
-          194.94,
-          264.53,
-          334.18
+          57.35,
+          129.08,
+          200.79,
+          272.47,
+          344.21
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          95.5,
-          214.9,
-          334.18,
-          453.5,
-          572.89
+          98.37,
+          221.35,
+          344.21,
+          467.11,
+          590.08
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          132.64,
-          298.43,
-          464.19,
-          629.95,
-          795.66
+          136.62,
+          307.38,
+          478.12,
+          648.85,
+          819.53
         ]
       }
     ]

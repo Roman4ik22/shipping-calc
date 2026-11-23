@@ -66,61 +66,61 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          6.98,
-          15.98,
-          35.79
+          7.19,
+          16.46,
+          36.86
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          9.29,
-          21.19,
-          47.78
+          9.57,
+          21.83,
+          49.21
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          13.47,
-          30.8,
-          69.23
+          13.87,
+          31.72,
+          71.31
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          23.19,
-          53.1,
-          119.36
+          23.89,
+          54.69,
+          122.94
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          39.01,
-          89.15,
-          200.55
+          40.18,
+          91.82,
+          206.57
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          66.88,
-          152.73,
-          343.74
+          68.89,
+          157.31,
+          354.05
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          92.8,
-          212.2,
-          477.48
+          95.58,
+          218.57,
+          491.8
         ]
       }
     ]
   },
-  "effective_date": "2026-11-16",
-  "note": "[Updated from ZTO International published rates March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]"
+  "effective_date": "2026-11-23",
+  "note": "[Updated from ZTO International published rates March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]"
 }

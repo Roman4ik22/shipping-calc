@@ -1,7 +1,7 @@
 {
   "carrier_id": "correos",
-  "effective_date": "2026-11-16",
-  "note": "Correos (Spain) international rates. Strong connections to Latin America and affordable European delivery. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]",
+  "effective_date": "2026-11-23",
+  "note": "Correos (Spain) international rates. Strong connections to Latin America and affordable European delivery. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]",
   "zones": [
     {
       "zone": 1,
@@ -93,31 +93,31 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          19.89,
-          26.56,
-          30.51,
-          53.1,
-          58.35
+          20.49,
+          27.36,
+          31.43,
+          54.69,
+          60.1
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          31.81,
-          42.46,
-          48.81,
-          95.5,
-          106.1
+          32.76,
+          43.73,
+          50.27,
+          98.37,
+          109.28
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          43.83,
-          58.35,
-          67.09,
-          122.01,
-          135.27
+          45.14,
+          60.1,
+          69.1,
+          125.67,
+          139.33
         ]
       },
       {
@@ -165,71 +165,71 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          19.89,
-          26.56,
-          30.51,
-          53.1,
-          58.35
+          20.49,
+          27.36,
+          31.43,
+          54.69,
+          60.1
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          31.81,
-          42.46,
-          48.81,
-          95.5,
-          106.1
+          32.76,
+          43.73,
+          50.27,
+          98.37,
+          109.28
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          43.83,
-          58.35,
-          67.09,
-          122.01,
-          135.27
+          45.14,
+          60.1,
+          69.1,
+          125.67,
+          139.33
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          65.64,
-          87.5,
-          100.79,
-          196.28,
-          217.53
+          67.61,
+          90.13,
+          103.81,
+          202.17,
+          224.06
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          109.37,
-          145.85,
-          167.81,
-          320.99,
-          355.36
+          112.65,
+          150.23,
+          172.84,
+          330.62,
+          366.02
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          173.06,
-          230.79,
-          265.23,
-          567.61,
-          631.27
+          178.25,
+          237.71,
+          273.19,
+          584.64,
+          650.21
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          238.68,
-          318.3,
-          365.99,
-          811.62,
-          901.81
+          245.84,
+          327.85,
+          376.97,
+          835.97,
+          928.86
         ]
       }
     ]

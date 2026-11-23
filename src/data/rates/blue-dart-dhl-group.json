@@ -65,57 +65,57 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          25.77,
-          31.56,
-          44.99
+          27.06,
+          33.14,
+          47.24
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          36.13,
-          70.11,
-          100.12
+          37.94,
+          73.62,
+          105.13
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          51.6,
-          157.6,
-          225.09
+          54.18,
+          165.48,
+          236.34
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          92.75,
-          297.79,
-          425.27
+          97.39,
+          312.68,
+          446.53
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          154.57,
-          490.31,
-          700.42
+          162.3,
+          514.83,
+          735.44
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          268.04,
-          770.56,
-          1100.69
+          281.44,
+          809.09,
+          1155.72
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          386.55,
-          1050.69,
-          1500.91
+          405.88,
+          1103.22,
+          1575.96
         ]
       }
     ],
@@ -123,61 +123,61 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          15.47,
-          25.04,
-          36.11
+          16.24,
+          26.29,
+          37.92
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          25.77,
-          56.1,
-          80.05
+          27.06,
+          58.91,
+          84.05
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          36.13,
-          126.03,
-          180.05
+          37.94,
+          132.33,
+          189.05
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          67.01,
-          238.19,
-          340.2
+          70.36,
+          250.1,
+          357.21
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          113.42,
-          392.3,
-          560.34
+          119.09,
+          411.92,
+          588.36
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          195.88,
-          616.47,
-          880.53
+          205.67,
+          647.29,
+          924.56
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          283.37,
-          840.56,
-          1200.84
+          297.54,
+          882.59,
+          1260.88
         ]
       }
     ]
   },
-  "effective_date": "2026-11-16",
-  "note": "Synced from blue-dart. Blue Dart Express rates. India's premier express delivery service with worldwide coverage via DHL partnership. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16]"
+  "effective_date": "2026-11-23",
+  "note": "Synced from blue-dart. Blue Dart Express rates. India's premier express delivery service with worldwide coverage via DHL partnership. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]"
 }
