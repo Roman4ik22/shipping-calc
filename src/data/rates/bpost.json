@@ -46,95 +46,95 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          12.1,
-          32.24,
-          52.33,
-          72.47
+          12.52,
+          33.37,
+          54.16,
+          75.01
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          16.09,
-          42.91,
-          69.81,
-          96.63
+          16.65,
+          44.41,
+          72.25,
+          100.01
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          23.31,
-          62.2,
-          101.19,
-          140.18
+          24.13,
+          64.38,
+          104.73,
+          145.09
         ]
       },
       {
         "weight_kg": 3,
         "prices_by_zone": [
-          29.77,
-          79.44,
-          129.14,
-          178.78
+          30.81,
+          82.22,
+          133.66,
+          185.04
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          40.29,
-          107.33,
-          174.5,
-          241.6
+          41.7,
+          111.09,
+          180.61,
+          250.06
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          67.65,
-          180.31,
-          293.13,
-          405.81
+          70.02,
+          186.62,
+          303.39,
+          420.01
         ]
       },
       {
         "weight_kg": 15,
         "prices_by_zone": [
-          93.4,
-          249.01,
-          404.87,
-          560.39
+          96.67,
+          257.73,
+          419.04,
+          580
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          115.98,
-          309.12,
-          502.53,
-          695.7
+          120.04,
+          319.94,
+          520.12,
+          720.05
         ]
       },
       {
         "weight_kg": 25,
         "prices_by_zone": [
-          342.23,
-          912.31,
-          1483.21,
-          2053.33
+          354.21,
+          944.24,
+          1535.12,
+          2125.2
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          160.97,
-          429.33,
-          697.94,
-          966.23
+          166.6,
+          444.36,
+          722.37,
+          1000.05
         ]
       }
     ]
   },
-  "effective_date": "2026-11-23",
-  "note": "bpost international rates from Belgium based on typical Belgian postal pricing. Standard parcel service to EU and intercontinental destinations. [Rates updated 2026-03-23]. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23]"
+  "effective_date": "2026-11-30",
+  "note": "bpost international rates from Belgium based on typical Belgian postal pricing. Standard parcel service to EU and intercontinental destinations. [Rates updated 2026-03-23]. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30]"
 }
