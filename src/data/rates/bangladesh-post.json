@@ -1,7 +1,7 @@
 {
   "carrier_id": "bangladesh-post",
-  "effective_date": "2026-11-30",
-  "note": "Estimated Bangladesh Post rates from Bangladesh. EMS and registered airmail services. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30]",
+  "effective_date": "2026-12-07",
+  "note": "Estimated Bangladesh Post rates from Bangladesh. EMS and registered airmail services. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30] [Rates adjusted 2026-12-07]",
   "zones": [
     {
       "zone": 1,
@@ -70,64 +70,64 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          30.08,
-          45,
-          59.97,
-          75.01
+          31.13,
+          46.58,
+          62.07,
+          77.64
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          39.98,
-          59.97,
-          80,
-          100.01
+          41.38,
+          62.07,
+          82.8,
+          103.51
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          57.99,
-          87,
-          116.01,
-          145.09
+          60.02,
+          90.04,
+          120.07,
+          150.17
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          100.01,
-          150.04,
-          199.98,
-          250.06
+          103.51,
+          155.29,
+          206.98,
+          258.81
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          168.04,
-          252.01,
-          336.04,
-          420.01
+          173.92,
+          260.83,
+          347.8,
+          434.71
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          288.02,
-          432.06,
-          576,
-          720.05
+          298.1,
+          447.18,
+          596.16,
+          745.25
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          400.03,
-          600.06,
-          800.08,
-          1000.05
+          414.03,
+          621.06,
+          828.08,
+          1035.05
         ]
       }
     ],
@@ -135,28 +135,28 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          30.08,
-          45,
-          59.97,
-          75.01
+          31.13,
+          46.58,
+          62.07,
+          77.64
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          39.98,
-          59.97,
-          80,
-          100.01
+          41.38,
+          62.07,
+          82.8,
+          103.51
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          57.99,
-          87,
-          116.01,
-          145.09
+          60.02,
+          90.04,
+          120.07,
+          150.17
         ]
       },
       {

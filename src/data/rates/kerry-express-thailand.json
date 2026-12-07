@@ -54,57 +54,57 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          4.76,
-          29.03,
-          63.76
+          4.9,
+          29.9,
+          65.67
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          4.76,
-          40.56,
-          81.16
+          4.9,
+          41.78,
+          83.59
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          6.46,
-          58.02,
-          110.13
+          6.65,
+          59.76,
+          113.43
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          11.82,
-          101.4,
-          188.39
+          12.17,
+          104.44,
+          194.04
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          19.72,
-          168.08,
-          318.86
+          20.31,
+          173.12,
+          328.43
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          35.72,
-          295.63,
-          565.17
+          36.79,
+          304.5,
+          582.13
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          51.55,
-          420.26,
-          805.73
+          53.1,
+          432.87,
+          829.9
         ]
       }
     ],
@@ -112,61 +112,61 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          7.05,
-          40.56,
-          81.16
+          7.26,
+          41.78,
+          83.59
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          7.05,
-          52.21,
-          104.36
+          7.26,
+          53.78,
+          107.49
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          9.57,
-          75.35,
-          139.07
+          9.86,
+          77.61,
+          143.24
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          17.71,
-          130.43,
-          237.7
+          18.24,
+          134.34,
+          244.83
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          29.54,
-          217.38,
-          405.81
+          30.43,
+          223.9,
+          417.98
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          53.78,
-          382.6,
-          724.55
+          55.39,
+          394.08,
+          746.29
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          77.47,
-          544.86,
-          1028.94
+          79.79,
+          561.21,
+          1059.81
         ]
       }
     ]
   },
-  "effective_date": "2026-11-30",
-  "note": "Synced from kerry-express. Kerry Express rates. Domestic Thailand rates from official Kerry Express rate card (THB converted at 35.5 THB/USD). International zones estimated. [Updated from official calculator/rate card March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30]"
+  "effective_date": "2026-12-07",
+  "note": "Synced from kerry-express. Kerry Express rates. Domestic Thailand rates from official Kerry Express rate card (THB converted at 35.5 THB/USD). International zones estimated. [Updated from official calculator/rate card March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30] [Rates adjusted 2026-12-07]"
 }

@@ -1,7 +1,7 @@
 {
   "carrier_id": "landmark-global",
-  "effective_date": "2026-11-30",
-  "note": "Estimated rates for Landmark Global (bpost subsidiary) cross-border e-commerce delivery. Actual rates depend on volume agreements and customs options. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30]",
+  "effective_date": "2026-12-07",
+  "note": "Estimated rates for Landmark Global (bpost subsidiary) cross-border e-commerce delivery. Actual rates depend on volume agreements and customs options. [Calibrated from industry benchmarks March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30] [Rates adjusted 2026-12-07]",
   "zones": [
     {
       "zone": 1,
@@ -157,118 +157,118 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          10.58,
-          18.98,
-          27.42,
-          35.84,
-          44.31,
-          52.78,
-          61.2,
-          69.64
+          10.9,
+          19.55,
+          28.24,
+          36.92,
+          45.64,
+          54.36,
+          63.04,
+          71.73
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          14.04,
-          25.3,
-          36.58,
-          47.88,
-          59.07,
-          70.37,
-          81.64,
-          92.83
+          14.46,
+          26.06,
+          37.68,
+          49.32,
+          60.84,
+          72.48,
+          84.09,
+          95.61
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          20.39,
-          36.76,
-          53.1,
-          69.34,
-          85.65,
-          102.03,
-          118.38,
-          134.65
+          21,
+          37.86,
+          54.69,
+          71.42,
+          88.22,
+          105.09,
+          121.93,
+          138.69
         ]
       },
       {
         "weight_kg": 3,
         "prices_by_zone": [
-          26,
-          46.88,
-          67.66,
-          88.46,
-          109.3,
-          130.17,
-          150.96,
-          171.79
+          26.78,
+          48.29,
+          69.69,
+          91.11,
+          112.58,
+          134.08,
+          155.49,
+          176.94
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          35.24,
-          63.35,
-          91.44,
-          119.56,
-          147.74,
-          175.89,
-          204.03,
-          232.18
+          36.3,
+          65.25,
+          94.18,
+          123.15,
+          152.17,
+          181.17,
+          210.15,
+          239.15
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          59.07,
-          106.37,
-          153.69,
-          200.87,
-          248.19,
-          295.42,
-          342.73,
-          390.01
+          60.84,
+          109.56,
+          158.3,
+          206.9,
+          255.64,
+          304.28,
+          353.01,
+          401.71
         ]
       },
       {
         "weight_kg": 15,
         "prices_by_zone": [
-          81.64,
-          146.88,
-          212.18,
-          277.48,
-          342.73,
-          408.02,
-          473.29,
-          538.57
+          84.09,
+          151.29,
+          218.55,
+          285.8,
+          353.01,
+          420.26,
+          487.49,
+          554.73
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          101.32,
-          182.32,
-          263.37,
-          344.4,
-          425.48,
-          506.55,
-          587.46,
-          668.58
+          104.36,
+          187.79,
+          271.27,
+          354.73,
+          438.24,
+          521.75,
+          605.08,
+          688.64
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          140.72,
-          253.22,
-          365.83,
-          478.32,
-          590.88,
-          703.45,
-          816.03,
-          928.6
+          144.94,
+          260.82,
+          376.8,
+          492.67,
+          608.61,
+          724.55,
+          840.51,
+          956.46
         ]
       }
     ]

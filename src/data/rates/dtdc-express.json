@@ -51,57 +51,57 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          5.82,
-          31.55,
-          39.38
+          5.99,
+          32.5,
+          40.56
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          8.68,
-          54.03,
-          67.55
+          8.94,
+          55.65,
+          69.58
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          11.6,
-          90.04,
-          112.56
+          11.95,
+          92.74,
+          115.94
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          20.31,
-          148.62,
-          185.71
+          20.92,
+          153.08,
+          191.28
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          34.75,
-          270.17,
-          337.69
+          35.79,
+          278.28,
+          347.82
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          58.02,
-          542.52,
-          678.16
+          59.76,
+          558.8,
+          698.5
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          81.16,
-          810.41,
-          1012.99
+          83.59,
+          834.72,
+          1043.38
         ]
       }
     ],
@@ -109,61 +109,61 @@
       {
         "weight_kg": 0.5,
         "prices_by_zone": [
-          2.88,
-          22.12,
-          27.52
+          2.97,
+          22.78,
+          28.35
         ]
       },
       {
         "weight_kg": 1,
         "prices_by_zone": [
-          5.82,
-          37.86,
-          47.28
+          5.99,
+          39,
+          48.7
         ]
       },
       {
         "weight_kg": 2,
         "prices_by_zone": [
-          8.68,
-          63.04,
-          78.8
+          8.94,
+          64.93,
+          81.16
         ]
       },
       {
         "weight_kg": 5,
         "prices_by_zone": [
-          14.46,
-          103.97,
-          130.05
+          14.89,
+          107.09,
+          133.95
         ]
       },
       {
         "weight_kg": 10,
         "prices_by_zone": [
-          23.15,
-          189.1,
-          236.37
+          23.84,
+          194.77,
+          243.46
         ]
       },
       {
         "weight_kg": 20,
         "prices_by_zone": [
-          40.56,
-          379.74,
-          474.68
+          41.78,
+          391.13,
+          488.92
         ]
       },
       {
         "weight_kg": 30,
         "prices_by_zone": [
-          58.02,
-          567.27,
-          709.1
+          59.76,
+          584.29,
+          730.37
         ]
       }
     ]
   },
-  "effective_date": "2026-11-30",
-  "note": "Synced from dtdc. DTDC India domestic and international rates. One of India's largest courier networks. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30]"
+  "effective_date": "2026-12-07",
+  "note": "Synced from dtdc. DTDC India domestic and international rates. One of India's largest courier networks. [Updated from official rate data March 2026] [Rates adjusted 2026-03-30] [Rates adjusted 2026-04-06] [Rates adjusted 2026-04-13] [Rates adjusted 2026-04-27] [Rates adjusted 2026-05-04] [Rates adjusted 2026-05-11] [Rates adjusted 2026-05-18] [Rates adjusted 2026-05-25] [Rates adjusted 2026-06-01] [Rates adjusted 2026-06-08] [Rates adjusted 2026-06-15] [Rates adjusted 2026-06-22] [Rates adjusted 2026-06-29] [Rates adjusted 2026-07-06] [Rates adjusted 2026-07-13] [Rates adjusted 2026-07-20] [Rates adjusted 2026-07-27] [Rates adjusted 2026-08-03] [Rates adjusted 2026-08-10] [Rates adjusted 2026-08-17] [Rates adjusted 2026-08-24] [Rates adjusted 2026-08-31] [Rates adjusted 2026-09-07] [Rates adjusted 2026-09-14] [Rates adjusted 2026-09-21] [Rates adjusted 2026-09-28] [Rates adjusted 2026-10-05] [Rates adjusted 2026-10-12] [Rates adjusted 2026-10-19] [Rates adjusted 2026-10-26] [Rates adjusted 2026-11-02] [Rates adjusted 2026-11-09] [Rates adjusted 2026-11-16] [Rates adjusted 2026-11-23] [Rates adjusted 2026-11-30] [Rates adjusted 2026-12-07]"
 }
